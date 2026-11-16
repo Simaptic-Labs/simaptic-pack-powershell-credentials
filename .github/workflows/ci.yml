@@ -1,0 +1,15 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pack:
+    uses: BC-SECURITY/empire-pack-ci/.github/workflows/pack.yml@9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+    with:
+      empire-ref: v8
+    secrets:
+      CI_APP_ID: ${{ secrets.CI_APP_ID }}
+      CI_APP_PRIVATE_KEY: ${{ secrets.CI_APP_PRIVATE_KEY }}

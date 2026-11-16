@@ -1,0 +1,10 @@
+authors:
+- handle: '@BCSecurity'
+  link: https://bc-security.org
+  name: BC Security
+description: PowerShell credential modules (non-mimikatz)
+module_source_dir: module_source
+modules_dir: modules
+name: powershell-credentials
+plugin_api: 1
+version: 1.0.0
