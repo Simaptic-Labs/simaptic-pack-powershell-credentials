@@ -9,7 +9,7 @@ PowerShell credential modules (non-mimikatz)
   with `empire-pack-ci`'s `shared-sources.yaml`. Do not edit one here: change it
   there, and the sync PR updates every pack.
 - CI (`.github/workflows/ci.yml`) calls the reusable workflow of
-  `BC-SECURITY/empire-pack-ci`, pinned by full commit SHA (`9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed`
+  `BC-SECURITY/empire-pack-ci`, pinned by full commit SHA (`30319e03f7311891b111fd2b5027f03cd18051c6`
   when this repo was created). Dependabot and the sync PRs bump the pin.
 - To release: raise `version` in `pack/plugin.yaml`, add a `## [X.Y.Z]` section to
   `CHANGELOG.md`, merge, then tag `vX.Y.Z`. The release workflow packages the
