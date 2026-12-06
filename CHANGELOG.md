@@ -5,6 +5,12 @@ All notable changes to `empire-pack-powershell-credentials` are documented here,
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.1.1]
+
+### Changed
+
+- Re-release of 1.1.0 from a merged pull request, so the bundle cut's release-origin check accepts it. No module changes.
+
 ## [1.1.0]
 
 ### Added
