@@ -1,4 +1,4 @@
-# empire-pack-powershell-credentials
+# simaptic-pack-powershell-credentials
 
 PowerShell credential modules (non-mimikatz)
 
