@@ -1,6 +1,6 @@
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
-from empire.server.utils.option_util import coerce_legacy_value
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
+from simaptic.server.utils.option_util import coerce_legacy_value
 
 
 class Module:
