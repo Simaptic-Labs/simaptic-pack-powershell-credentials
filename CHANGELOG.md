@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-powershell-credentials` are documented her
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.1.2]
+
+### Fixed
+
+- `tokens` and `credential_injection` still had `from empire` imports, causing `ModuleNotFoundError` at startup. Renamed to `from simaptic`. The fix was already on main but the v1.1.1 tag predated it, so the release tarball was stale.
+
 ## [1.1.1]
 
 ### Changed
