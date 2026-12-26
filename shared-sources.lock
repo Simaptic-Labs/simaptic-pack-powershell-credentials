@@ -1,4 +1,4 @@
-empire_pack_ci: 30319e03f7311891b111fd2b5027f03cd18051c6
+simaptic_pack_ci: 30319e03f7311891b111fd2b5027f03cd18051c6
 files: {}
 roots:
 - powershell/credentials
